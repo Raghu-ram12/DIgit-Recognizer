@@ -1,7 +1,6 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
 import io
-
 from fastapi import FastAPI, File, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from PIL import Image
