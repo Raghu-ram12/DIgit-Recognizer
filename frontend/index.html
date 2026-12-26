@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digit Recognizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>Digit Recognizer</h1>
+    <p class="subtitle">Draw a single digit (0–9) below</p>
+
+    <canvas id="c" width="280" height="280"></canvas>
+
+    <div class="controls">
+      <button id="clear" type="button">Clear</button>
+      <button id="predict" type="button">Predict</button>
+    </div>
+
+    <div class="result-box">
+      <div id="out"><span class="placeholder">Prediction will appear here</span></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
