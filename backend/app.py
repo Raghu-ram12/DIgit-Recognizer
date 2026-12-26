@@ -8,13 +8,14 @@ import numpy as np
 import onnxruntime as ort
 
 ort_session = None
-
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "models" / "model.onnx
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     global ort_session
     ort_session = ort.InferenceSession(
-        "models/model.onnx",
+        str(MODEL_PATH),
         providers=["CPUExecutionProvider"],
     )
     yield
