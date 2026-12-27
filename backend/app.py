@@ -9,7 +9,7 @@ import onnxruntime as ort
 
 ort_session = None
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "model.onnx
+MODEL_PATH = BASE_DIR / "models" / "model.onnx"
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
